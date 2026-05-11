@@ -1,0 +1,131 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    outline: none;
+    border: none;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    position: relative;
+}
+
+body {
+    min-height: 100svh;
+    background-color: rgb(250, 248, 248);
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: rgba(14, 13, 13, 0.87);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+}
+
+header h1 a {
+    padding: 10px;
+    font-size: 30px;
+    color: white;
+}
+
+
+header nav ul {
+    display: flex;
+    gap: 20px;
+    padding: 10px;
+}
+
+header nav ul li a {
+    color: white;
+    font-size: 18px;
+}
+
+.main {
+    flex: 1;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 30px 10px;
+    width: 100%;
+}
+
+.search {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.search p {
+    color: rgb(10, 10, 10);
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.search input {
+    width: 80%;
+    max-width: 800px;
+    padding: 10px 15px;
+    border: 1px solid black;
+    border-radius: 7px;
+    font-size: 18px;
+}
+
+.sec-title {
+    color: rgb(36, 35, 35);
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+footer {
+    background-color: rgba(14, 13, 13, 0.87);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.recipes {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.recipe-row {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 25px;
+    border-bottom: 2px solid rgb(22, 22, 22);
+}
+
+.recipe-row:last-child {
+    border-bottom: none;
+}
+
+.recipe-img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.recipe-info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.recipe-info h3 {
+    font-size: 22px;
+    color: black;
+}
+
+.recipe-info p {
+    color: black;
+    line-height: 1.5;
+}
+
+.recipe-info p strong {
+    color: rgba(14, 13, 13, 0.87);
+}
